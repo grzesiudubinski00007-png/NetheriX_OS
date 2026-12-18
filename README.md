@@ -18,6 +18,24 @@ Powered by the **KDE Plasma** desktop environment, NetheriX OS features a modern
 - **System Utilities** – essential tools for everyday use and administration.
 - **NetheriX Ecosystem** – integration with projects and tools developed under the NetheriX brand.
 
+## NetheriX Customizer v1.0
+
+A native KDE Plasma personalization center with an OLED Dark / Matrix interface.
+
+- Change Plasma themes, color schemes, application styles and wallpapers.
+- Choose NetheriX OLED Dark, Matrix, Classic or Light presets.
+- Adjust panel height and visibility, and desktop icon size.
+- Save, load, rename, delete, export and import appearance profiles.
+- Back up user configuration before applying changes and restore the last backup.
+- View the NAS profile and open NetheriX Adaptive System without changing its power settings.
+- Launch from the KDE application menu. Plasma Welcome is suppressed in the default configuration.
+
+See the [Customizer guide](docs/NetheriX-Customizer-v1.0.md) for usage and compatibility limits. Screen saver controls and transparency settings are not currently implemented.
+
+## NetheriX Adaptive System
+
+NAS provides Automatic, Gaming, Server, Office, Maximum Gaming and Maximum Power Saving profiles. It detects hardware at runtime and offers a KDE first-run wizard. Available power mechanisms depend on the hardware and installed tools.
+
 ## 🎨 Design Philosophy
 
 NetheriX OS embraces a dark, minimalist interface inspired by the Matrix aesthetic.
@@ -46,7 +64,7 @@ Its visual identity combines:
 
 **NetheriX OS is currently under active development.**
 
-The system configuration, desktop environment, custom branding, wallpapers, and software integration are being prepared for the first ISO release.
+The system configuration, NAS and Customizer are under development. ISO availability and hardware compatibility depend on the build and testing results.
 
 Features and hardware compatibility will be verified through testing.
 
